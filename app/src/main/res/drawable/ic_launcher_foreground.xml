@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Vcode Pro mark: a code chevron folding into a V, with a build node. Original artwork. -->
+    <path android:fillColor="#113A33" android:pathData="M34,30 h40 a10,10 0 0 1 10,10 v28 a10,10 0 0 1 -10,10 h-40 a10,10 0 0 1 -10,-10 v-28 a10,10 0 0 1 10,-10 Z" />
+    <path android:fillColor="#62E6C8" android:pathData="M38,39 L51,39 L58,58 L65,39 L78,39 L64,74 L52,74 Z" />
+    <path android:fillColor="#07110F" android:pathData="M74,69 h8 v8 h-8 Z" />
+    <path android:fillColor="#62E6C8" android:pathData="M74,72 h8 v2 h-8 Z M77,69 h2 v8 h-2 Z" />
+</vector>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" role="img" aria-label="Vcode Pro">
+  <!-- Text uses the bundled fonts (Manrope ExtraBold, JetBrains Mono Medium). lockup.png is the canonical render. -->
+  <defs>
+    <g id="mark">
+      <rect width="512" height="512" rx="112" fill="#07110F"/>
+      <g transform="scale(4.740741)">
+        <rect x="24" y="30" width="60" height="48" rx="10" fill="#113A33"/>
+        <path d="M38 39H51L58 58L65 39H78L64 74H52Z" fill="#62E6C8"/>
+        <rect x="74" y="69" width="8" height="8" rx="1" fill="#07110F"/>
+        <rect x="74" y="72" width="8" height="2" fill="#62E6C8"/>
+        <rect x="77" y="69" width="2" height="8" fill="#62E6C8"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#mark" transform="translate(40 80) scale(0.625)"/>
+  <text x="410" y="300" font-family="Manrope, sans-serif" font-weight="800" font-size="200" fill="#F1FAF6">Vcode</text>
+  <rect x="1070" y="228.5" width="149" height="95" rx="30" fill="#113A33" stroke="#223832" stroke-width="3"/>
+  <text x="1144.5" y="300" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-weight="500" font-size="56" fill="#62E6C8">Pro</text>
+</svg>

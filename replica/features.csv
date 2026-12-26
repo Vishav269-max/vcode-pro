@@ -1,0 +1,44 @@
+feature,area,priority,original,clone,notes
+Choose a real project folder and edit real files,workspace,must,yes,yes,App-private workspace folders under filesDir/workspaces; create/switch/manage in app.
+Persistent agent sessions with titles and timestamps,chats,must,yes,yes,Stored locally in state.json; searchable and deletable.
+Describe a task and let the agent call tools,agent loop,must,yes,yes,Offline demo engine plus real provider tool-call loops.
+Read / list files,agent tools,must,yes,yes,list_files + read_file.
+Create / overwrite files,agent tools,must,yes,yes,write_file with canonical-path containment and backup.
+Patch existing files,agent tools,should,yes,yes,replace_in_file tool.
+Run shell commands in the workspace,agent tools,must,yes,yes,run_command via sh -c with timeout, output cap and approval.
+Approval prompts before risky tools,permissions,must,yes,yes,Modal approval dialog (Allow once / Always allow / Deny); edits auto-approved by default and switchable.
+Undo the last file change,agent loop,must,yes,yes,Session undo stack restores previous content or deletes a created file.
+Build mode,agent modes,must,yes,yes,Read/write/run allowed subject to approvals.
+Plan mode (read-only),agent modes,must,yes,yes,Write/replace/run blocked with a clear notice.
+Bring your own API key,providers,must,yes,yes,Keys stored in app-private state; masked input; never logged.
+OpenAI-compatible provider protocol,providers,must,yes,yes,Includes OpenAI and custom OpenAI-compatible endpoints.
+Anthropic provider protocol,providers,must,yes,yes,Native Messages API with tool use.
+Google Gemini provider protocol,providers,must,yes,yes,Native generateContent function calling.
+Local model presets (Ollama / LM Studio),providers,should,yes,yes,Presets use OpenAI-compatible protocol with editable localhost base URL.
+200+ provider catalogue,providers,should,yes,partial,12 curated public presets + unlimited custom endpoints; no original catalogue copied.
+Offline demo engine (no key needed),providers,must,no,yes,Vcode Local Demo: clearly labelled deterministic templates for weather/landing/todo/python/list/run prompts.
+Model picker sheet,providers,must,yes,yes,Searchable bottom sheet with active check and manage link.
+Provider editor with validation,providers,must,yes,yes,Name/base URL/model/protocol/API key; save and set active.
+Fail clearly when a key is missing or a provider errors,errors,must,yes,yes,Inline error card in chat with a route to Providers; provider HTTP errors surfaced.
+Stop a running response,agent loop,should,yes,yes,Stop cancels the agent loop and marks the message stopped; a tool already executing finishes and is recorded, undoable for writes.
+Chat search,chats,should,yes,yes,Filters sessions by title and message text; no-results state.
+Delete chat with confirmation,chats,should,yes,yes,Kebab menu + confirmation dialog.
+Workspace file browser,files,should,yes,yes,Recursive tree with sizes; refresh and new file.
+Direct file viewer/editor,files,should,yes,yes,Monospace editor with dirty indicator and save.
+Run command from Files sheet,terminal,should,yes,yes,Uses the same safe command runner and approval rules.
+Custom skills,skills,should,yes,yes,Name + instructions saved locally and appended to the real system prompt.
+Custom slash commands,skills,could,yes,no,Not in this slice.
+MCP servers,integrations,could,yes,no,Settings copy does not claim MCP support; listed as later work.
+Web fetch tool,agent tools,should,yes,yes,fetch_url for connected models; plain-text/HTML stripping with size cap.
+Web search tool,agent tools,could,yes,no,Needs a search API agreement or key; out of scope.
+Image attachments,chat,could,yes,no,Not in this slice.
+Light / dark / system themes,appearance,should,yes,yes,Dark default; full light palette; persisted.
+Material You dynamic colour,appearance,could,yes,yes,Android 12+ opt-in switch; off by default.
+About screen,about,could,yes,yes,Brand,version,principles,licences.
+Video Studio timeline / effects / export,video,could,yes,skip,Separate v1.1 module; out of core coding-agent slice.
+AI video chat with undo,video,could,yes,skip,Separate v1.1 module.
+Linux subsystem / terminal toolchain,linux,could,yes,skip,Recorded as later milestone.
+On-device APK build / Gradle pipeline,android build,could,yes,skip,Recorded as later milestone.
+Browser / SSH client,browser,could,yes,skip,Recorded as later milestone.
+Hosted free models / provider hub,providers,must,yes,skip,Uses original service; Vcode Pro is BYOK + offline demo.
+Account signup / login,onboarding,could,yes,skip,Original privacy policy says no account; Vcode Pro is local-first without accounts.

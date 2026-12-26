@@ -1,0 +1,15 @@
+# Gradle and Android build output
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+*.log

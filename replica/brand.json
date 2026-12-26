@@ -1,0 +1,26 @@
+{
+  "avoid": [
+    "Clozed Code",
+    "Clozed",
+    "ClozedAI",
+    "aidevgenius",
+    "AI DEVGENIUS"
+  ],
+  "domains": [
+    "clozedcode.app",
+    "clozedcode.com",
+    "com.clozed.code",
+    "com.clozedcode.sun",
+    "aidevgenius.com",
+    "sun.aidevgenius.com"
+  ],
+  "colors": [
+    "#E77548",
+    "#EB7C52",
+    "#CF6B49",
+    "#DF8F6F",
+    "#B87863",
+    "#140F0C",
+    "#262523"
+  ]
+}
